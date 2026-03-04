@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="urdu">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Download Process</title>
+    <link rel="stylesheet" href="search.css" />
+  </head>
+  <body class = "light">
+    <div id="main">
+      <div id="form-section">
+        <form>
+          <h3>New Call</h3>
+          <div id="inp-section">
+            <label>Image url:</label>
+            <input class="profile" type="text" required placeholder="profile.jpg" />
+          </div>
+
+          <div id="inp-section">
+            <label>Full Name:</label>
+            <input class="username" type="text" required placeholder="Enter your name" />
+          </div>
+
+          <div id="inp-section">
+            <label>Home Town:</label>
+            <input class="town" type="text" required placeholder="Enter home town" />
+          </div>
+
+          <div id="inp-section">
+            <label>Purpose:</label>
+            <input class="purpose" type="text" required placeholder="e.g  Enter Purpose" />
+          </div>
+
+          <div id="category">
+            <div id="radio">
+              <input type="radio" required name="option" value="Emergency"/> &nbsp; Emergency
+            </div>
+            <div id="radio">
+              <input  type="radio" required name="option" value="Work"/> &nbsp; Work
+            </div>
+            <div id="radio">
+              <input  type="radio" required name="option" value="Important"/> &nbsp; Important
+            </div>
+            <div id="radio">
+              <input  type="radio" required name="option" value="Urgent"/> &nbsp; Urgent
+            </div>
+            <div id="radio">
+              <input  type="radio" required name="option" value="Personal"/> &nbsp; Personal
+            </div>
+            
+            <div id="radio">
+              <input type="radio" required name="option" value="Other"/> &nbsp; Other
+            </div>
+          </div>
+
+          <div id="inp-section" class="submit-close">
+            <button type="submit" class="btn" id="create-submit">Create</button>
+            <button type="button" class="btn" id="close">Close</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="card-section">
+            <div id="card">
+                <div id="icons">
+                    <i id="plusbtn" class="fa-solid fa-circle-plus"></i>
+                    <i id="upBtn" class="fa-solid fa-circle-arrow-up"></i>
+                    <i id="downBtn" class="fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <div class="stack">
+                   
+                </div>
+    
+                <div id="card-color">
+                  <div id="boxColor" class="box-color1"></div>
+                  <div id="boxColor" class="box-color2"></div>
+                  <div id="boxColor" class="box-color3"></div>
+                  <div id="boxColor" class="box-color4"></div>
+                </div>
+            </div>
+      </div>
+    </div>
+
+    <!-- JS tum yahan likho ge -->
+    <script src="search.js"></script>
+  </body>
+</html>
